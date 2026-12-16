@@ -87,6 +87,8 @@ git push -u origin main
 
 Periksa `app.py`, `requirements.txt`, dan `data/panama_barber_dw.sqlite` pada branch `main` di GitHub. Gunakan snapshot simulasi yang disertakan untuk repositori tugas. Masuk ke Community Cloud, pilih **Create app**, lalu pilih GitHub sebagai sumber. Isi repositori, branch `main`, dan main file path `app.py`. Pilih Python 3.12 di **Advanced settings**, lalu deploy. Aplikasi membaca SQLite dari repositori dan tidak membutuhkan kredensial MySQL. [Panduan deploy Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app)
 
+Jika aplikasi sudah terpasang dengan Python 3.14, push `requirements.txt` terbaru ke branch yang dipakai aplikasi. Streamlit Cloud otomatis memasang ulang dependensi. Untuk Python 3.14, file ini memilih Streamlit 1.52.2 dan Altair 6.0.0 agar impor Altair dapat berjalan pada versi Python tersebut.
+
 Buka URL `streamlit.app` yang diberikan. Jalankan checklist dengan rentang 1 Oktober–30 November 2026 dan kategori **Semua**, lalu coba kedua filter. Gunakan URL tersebut sebagai tautan dashboard pada bagian 3.9.3 laporan.
 
 ## Checklist verifikasi
